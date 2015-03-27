@@ -18,30 +18,30 @@ Le classi sono le seguenti
 -- ritorna lo stato a cui porta l'unica transizione attivabile nella configurazione corrente con evento_corrente
 
 ### TRANSIZIONE
-##### attributi
+#### attributi
 - evento: STRING
 - condizione: STRING
 - azione: AZIONE
 - target: STATO
 
 ### deferred AZIONE
-##### attributi
+#### attributi
 - id: STRING
 
 ### ASSEGNAZIONE
 _inherit_ AZIONE
-##### attributi
+#### attributi
 - condizione: STRING
 - valore: BOOLEAN
 
-## FITTIZIA
+### FITTIZIA
 _inherit_ AZIONE
 
-## CONFIGURAZIONE
-### attributi
+### CONFIGURAZIONE
+#### attributi
 - stato_corrente: STATO
 - condizioni: HASH_TABLE STRING,BOOLEAN  
 
-### feature
+#### feature
 * *chiusura*  
 -- assicura che stato_corrente sia uno stato stabile, eseguendo tutte le transizioni  
