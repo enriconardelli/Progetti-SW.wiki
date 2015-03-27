@@ -13,7 +13,7 @@ Le classi sono le seguenti
 -- ritorna falso se con evento_corrente sono attivabili nella configurazione corrente almeno 2 transizioni  
 
 * *target* (evento_corrente: STRING): STATO  
-**require** *determinismo*(evento_corrente)  
+**require** *determinismo* (evento_corrente)  
 -- ritorna Void se con evento_corrente nella configurazione corrente non è attivabile alcuna transizione  
 -- ritorna lo stato a cui porta l'unica transizione attivabile nella configurazione corrente con evento_corrente
 
