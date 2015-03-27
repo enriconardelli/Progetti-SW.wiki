@@ -1,7 +1,7 @@
 L'obiettivo è realizzare un'applicazione Eiffel che legge la specifica di una Statecharts ed esegue gli eventi passati ad essa.  
 Nella versione 0 di tale applicazione modelliamo StateCharts che sono di semplicemente automi a stati finiti (FSA) cioè senza gerarchia e senza parallelismo.  
 Non rappresentiamo la storia, né i connettori.  
-Nota: _bisogna approfondire il discorso di stati iniziali (default) e finali, al momento assumiamo che il primo stato è lo stato iniziale e l'ultimo stato e lo stato finale_.  
+Nota: _bisogna approfondire il discorso di stati iniziali (default) e finali, al momento assumiamo che il primo stato è lo stato iniziale e l'ultimo stato è lo stato finale_.  
 
 La SC viene rappresentata da un file XML scritto secondo il formato di SCXML.  
 Eventi, condizioni e azioni sono semplici stringhe alfanumeriche, senza alcun operatore logico di combinazione o modifica.  
