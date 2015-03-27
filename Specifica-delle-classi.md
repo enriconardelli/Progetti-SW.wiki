@@ -17,20 +17,20 @@ Le classi sono le seguenti
 -- ritorna Void se con evento_corrente nella configurazione corrente non è attivabile alcuna transizione  
 -- ritorna lo stato a cui porta l'unica transizione attivabile nella configurazione corrente con evento_corrente
 
-## TRANSIZIONE
-### attributi
+### TRANSIZIONE
+##### attributi
 - evento: STRING
 - condizione: STRING
 - azione: AZIONE
 - target: STATO
 
-## deferred AZIONE
-### attributi
+### deferred AZIONE
+##### attributi
 - id: STRING
 
-## ASSEGNAZIONE
+### ASSEGNAZIONE
 _inherit_ AZIONE
-### attributi
+##### attributi
 - condizione: STRING
 - valore: BOOLEAN
 
