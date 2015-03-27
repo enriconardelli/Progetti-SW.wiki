@@ -1,3 +1,8 @@
 Usiamo questo wiki per documentare le specifiche del progetto Eiffel di esecuzione di StateCharts.
 
-La versione iniziale delle specifiche è in un documento che dobbiamo trovare il modo di linkare.
+La [versione 0 delle specifiche](https://github.com/enriconardelli/Progetti-SW/wiki/Specifiche-esecutore-di-StateCharts-%28vers.0%29).
+
+Nella versione 1 aggiungeremo ...
+
+Dovremmo forse fare un piano di evoluzione...
+
