@@ -1,15 +1,13 @@
-# Specifica delle classi
+Le classi sono le seguenti
 
-Le classi sono descritte nel seguito
-
-## STATO
-### attributi
+### STATO
+#### attributi
 - id: STRING  
 - iniziale: BOOLEAN ???non serve???  
 - finale: BOOLEAN  
 - transizioni: ARRAY<TRANSIZIONE>  
 
-### features
+#### features
 * *determinismo* (evento_corrente: STRING): BOOLEAN  
 -- ritorna vero se con evento_corrente è attivabile nella configurazione corrente al più 1 transizione  
 -- ritorna falso se con evento_corrente sono attivabili nella configurazione corrente almeno 2 transizioni  
