@@ -19,7 +19,7 @@ La feature di creazione (_start_) della root
   - transizioni la cui condizione non è l'id di alcun data
   - azioni di assegnazione la cui condizione non è l'id di alcun data
 - eventuali ulteriori verifiche statiche (da decidere quali saranno)
-- esegue l'evoluzione della SC letta sulla base degli eventi nel file eventi.txt
+- esegue l'evoluzione della SC letta sulla base degli eventi nel file _eventi.txt_
 
 La feature _ottieni_evento_ serve per filtrare eventuali eventi ignoti
 
@@ -40,7 +40,7 @@ La feature _ottieni_evento_ serve per filtrare eventuali eventi ignoti
 
 **NB** _va fatta la gestione della fine del file durante la lettura_
 
-La feature _evolvi_SC_ serve per far percorrere alla SC la sequenza di stati determinata dagli eventi nel file eventi.txt
+La feature _evolvi_SC_ serve per far percorrere alla SC la sequenza di stati determinata dagli eventi nel file _eventi.txt_
 
 	evolvi_SC
 	  FROM
@@ -54,7 +54,8 @@ La feature _evolvi_SC_ serve per far percorrere alla SC la sequenza di stati det
 	    ELSE
 	      conf.stato_corrente := conf.stato_corrente.target(evento_corrente)
 
-Aggiungere feature per tracciare su file:
-- la SC costruita dal programma
+Aggiungere feature per tracciare quanto accade scrivendo su file _model_out.txt_:
+- la SC costruita dal programma (cioè il file _model.txt_ letto)
 - la configurazione iniziale in termini di stato e nomi-valori delle condizioni
-- l'evoluzione della SC in termini di sequenza di:
+- l'evoluzione della SC in termini di sequenza di quintuple:
+  -  stato, evento, condizione, azione, target
