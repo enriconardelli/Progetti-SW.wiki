@@ -55,7 +55,7 @@ La feature _evolvi_SC_ serve per far percorrere alla SC la sequenza di stati det
 	      conf.stato_corrente := conf.stato_corrente.target(evento_corrente)
 
 Aggiungere feature per tracciare quanto accade scrivendo su file _model_out.txt_:
-- la SC costruita dal programma (cioè il file _model.txt_ letto)
+- la SC costruita dal programma (cioè il file _model.xml_ letto)
 - la configurazione iniziale in termini di stato e nomi-valori delle condizioni
 - l'evoluzione della SC in termini di sequenza di quintuple:
   -  stato, evento, condizione, azione, target
