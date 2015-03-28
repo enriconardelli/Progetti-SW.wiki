@@ -7,7 +7,7 @@ Le classi sono le seguenti
 - finale: BOOLEAN  
 - transizioni: ARRAY<TRANSIZIONE>  
 
-#### features
+#### routines
 * *determinismo* (evento_corrente: STRING): BOOLEAN  
 -- ritorna vero se con evento_corrente è attivabile nella configurazione corrente al più 1 transizione  
 -- ritorna falso se con evento_corrente sono attivabili nella configurazione corrente almeno 2 transizioni  
@@ -42,6 +42,6 @@ _inherit_ AZIONE
 - stato_corrente: STATO
 - condizioni: HASH_TABLE STRING,BOOLEAN  
 
-#### feature
+#### routines
 * *chiusura*  
 -- assicura che stato_corrente sia uno stato stabile, eseguendo tutte le transizioni  
