@@ -1,5 +1,5 @@
-### ROOT
-La classe radice dell'applicazione ha la struttura descritta nel seguito.
+### ESECUTORE
+La classe radice (ESECUTORE) dell'applicazione ha la struttura descritta nel seguito.
 
 #### attributi
 conf: CONFIGURAZIONE
@@ -12,7 +12,7 @@ eventi: HASH_TABLE\<STRING,EVENTO\>
 -- serve durante la lettura degli eventi dal file  
 
 #### routines
-La feature di creazione (_start_) della root
+La feature di creazione (_start_) di ESECUTORE
 - legge file SCXML facendone il parsing e creando l'albero che rappresenta la struttura XML
 - visita l'albero XML istanziando stati, transizione e configurazione e segnalando i seguenti errori:
   - transizioni il cui target non è l'id di alcuno state
