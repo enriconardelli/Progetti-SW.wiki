@@ -1,5 +1,7 @@
 Le classi sono le seguenti
 
+
+***
 ### STATO
 #### attributi
 - id: STRING  
@@ -17,6 +19,7 @@ Le classi sono le seguenti
 -- ritorna Void se con evento_corrente nella configurazione corrente non è attivabile alcuna transizione  
 -- ritorna lo stato a cui porta l'unica transizione attivabile nella configurazione corrente con evento_corrente
 
+***
 ### TRANSIZIONE
 #### attributi
 - evento: STRING
@@ -24,19 +27,23 @@ Le classi sono le seguenti
 - azione: AZIONE
 - target: STATO
 
+***
 ### deferred AZIONE
 #### attributi
 - id: STRING
 
+***
 ### ASSEGNAZIONE
 _inherit_ AZIONE
 #### attributi
 - condizione: STRING
 - valore: BOOLEAN
 
+***
 ### FITTIZIA
 _inherit_ AZIONE
 
+***
 ### CONFIGURAZIONE
 #### attributi
 - stato_corrente: STATO
