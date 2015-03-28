@@ -6,7 +6,7 @@ I tag ammessi sono:
   - transition
 - final
 
-In datamodel si rappresentano le condizioni.
+In datamodel si rappresentano le condizioni (che sono booleane nella versione 0) ed i loro valori iniziali.  
 Gli attributi ammessi sono (+ obbligatorio):
 - scxml
   - +xmlns
