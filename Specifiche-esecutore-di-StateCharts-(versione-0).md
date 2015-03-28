@@ -13,3 +13,5 @@ Gli eventi che vengono letti dalla SC per determinare la sua evoluzione sono rap
 [Formato del file che rappresenta la SC](https://github.com/enriconardelli/Progetti-SW/wiki/Formato-del-file-che-rappresenta-la-SC)
 
 [Specifica delle classi](https://github.com/enriconardelli/Progetti-SW/wiki/Specifica-delle-classi)
+
+[Descrizione della classe radice dell'applicazione](La-classe-radice-dell%27applicazione)
