@@ -1,4 +1,7 @@
 L'obiettivo è realizzare un'applicazione Eiffel che legge la specifica di una Statecharts ed esegue gli eventi passati ad essa.  
+
+MODIFICA
+
 Nella versione 0 di tale applicazione modelliamo StateCharts che sono semplicemente automi a stati finiti (FSA) cioè senza gerarchia e senza parallelismo.  
 Non rappresentiamo né la storia, né i connettori.  
 
