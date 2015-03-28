@@ -15,7 +15,7 @@ La versione 2 aggiunge:
 - gli stati paralleli
 - ... _da completare_
 
-La versione 3 aggiunge
+La versione 3 aggiunge:
 - alcune condizioni pre-definite:
   - in(state)
   - ... _da completare_
@@ -27,5 +27,4 @@ La versione 4 aggiunge:
 - la storia (deep e shallow)
   - ... _da completare_
 
-Le estensioni delle varie versioni potrebbero anche essere gestite in parallelo...
-
+Le estensioni delle varie versioni potrebbero anche essere realizzate in parallelo dai vari gruppi.
