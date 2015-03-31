@@ -20,6 +20,6 @@ Gli attributi ammessi sono (+ obbligatorio):
 - transition
   - event
   - condition
-  - target
+  - +target
 - final
   - +id
