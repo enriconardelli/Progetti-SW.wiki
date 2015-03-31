@@ -7,7 +7,7 @@ Le classi sono le seguenti
 - id: STRING  
 - iniziale: BOOLEAN ???non serve???  
 - finale: BOOLEAN  
-- transizioni: ARRAY<TRANSIZIONE>  
+- transizioni: ARRAY\<TRANSIZIONE\>  
 
 #### routines
 * *determinismo* (evento_corrente: STRING): BOOLEAN  
@@ -47,7 +47,7 @@ _inherit_ AZIONE
 ### CONFIGURAZIONE
 #### attributi
 - stato_corrente: STATO
-- condizioni: HASH_TABLE STRING,BOOLEAN  
+- condizioni: HASH_TABLE\<STRING,BOOLEAN\>  
 
 #### routines
 * *chiusura*  
