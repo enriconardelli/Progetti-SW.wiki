@@ -11,7 +11,7 @@ Gli attributi ammessi sono (+ obbligatorio):
 - scxml
   - +xmlns
   - +version
-  - initial (se assente il primo elemento state presente nel file è lo stato iniziale)
+  - initial (se assente, il primo elemento state presente nel file è lo stato iniziale)
 - data
   - +id
   - +expr
