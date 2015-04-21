@@ -7,7 +7,7 @@ Eventi, condizioni e azioni sono semplici stringhe alfanumeriche, senza alcun op
 Le condizioni rappresentano valori booleani.  
 Le azioni sono atomiche (si stampa la stringa) oppure assegnazione a condizioni di vero/falso. 
 Non consideriamo alcun evento, condizione, azione, né predefiniti né derivati.
-[Un esempio completo di file SCXML](Formato-del-file-che-rappresenta-la-SC)
+[Un esempio completo di file SCXML](Un-esempio-completo-di-file-SCXML)
 
 Gli eventi che vengono letti dalla SC per determinare la sua evoluzione sono rappresentati in un file testuale _eventi.txt_, uno per riga.
 
