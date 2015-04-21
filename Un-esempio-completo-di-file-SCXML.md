@@ -1,31 +1,31 @@
-		&lt;?xml version="1.0" encoding="UTF-8"?&gt;
-		&lt;scxml xmlns="http://www.w3.org/2005/07/scxml" version="1.0" initial="one"&gt;
-			&lt;datamodel&gt;
-				&lt;data id="alfa" expr="true" /&gt;
-				&lt;data id="beta" expr="true" /&gt;
-				&lt;data id="gamma" expr="false" /&gt;
-			&lt;/datamodel&gt;
-			&lt;state id="one"&gt;
-				&lt;transition event="star" cond="alfa" target="two"&gt;
-					&lt;assign location="alfa" expr="false" /&gt;
-					&lt;assign location="beta" expr="false" /&gt;
-				&lt;/transition&gt;
-				&lt;transition event="circle" cond="beta" target="three"&gt;
-					&lt;assign name="alfa" expr="true" /&gt;
-					&lt;log name="una prima azione" /&gt;
-				&lt;/transition&gt;
-			&lt;/state&gt;
-			&lt;state id="two"&gt;
-				&lt;transition event="square" target="three"&gt;
-					&lt;log name="una seconda azione" /&gt;
-				&lt;/transition&gt;
-			&lt;/state&gt;
-			&lt;state id="three"&gt;
-				&lt;transition event="plus" target="one"&gt;
-					&lt;assign name="alfa" expr="false" /&gt;
-				&lt;/transition&gt;
-				&lt;transition event="minus" target="one"&gt;
-					&lt;assign name="alfa" expr="true" /&gt;
-				&lt;/transition&gt;
-			&lt;/state&gt;
-		&lt;/scxml&gt;
+		<?xml version="1.0" encoding="UTF-8"?>
+		<scxml xmlns="http://www.w3.org/2005/07/scxml" version="1.0" initial="one">
+			<datamodel>
+				<data id="alfa" expr="true" />
+				<data id="beta" expr="true" />
+				<data id="gamma" expr="false" />
+			</datamodel>
+			<state id="one">
+				<transition event="star" cond="alfa" target="two">
+					<assign location="alfa" expr="false" />
+					<assign location="beta" expr="false" />
+				</transition>
+				<transition event="circle" cond="beta" target="three">
+					<assign name="alfa" expr="true" />
+					<log name="una prima azione" />
+				</transition>
+			</state>
+			<state id="two">
+				<transition event="square" target="three">
+					<log name="una seconda azione" />
+				</transition>
+			</state>
+			<state id="three">
+				<transition event="plus" target="one">
+					<assign name="alfa" expr="false" />
+				</transition>
+				<transition event="minus" target="one">
+					<assign name="alfa" expr="true" />
+				</transition>
+			</state>
+		</scxml>
