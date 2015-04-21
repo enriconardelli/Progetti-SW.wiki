@@ -4,6 +4,8 @@ I tag ammessi sono:
     - data
 - state
   - transition
+    - assign
+    - log
 - final
 
 In datamodel si rappresentano le condizioni (che sono booleane nella versione 0) ed i loro valori iniziali.  
@@ -21,5 +23,10 @@ Gli attributi ammessi sono (+ obbligatorio):
   - event
   - condition
   - +target
+- assign
+  - +location
+  - +expr
+- log
+  - +expr
 - final
   - +id
