@@ -1,3 +1,5 @@
+Per l'interpretazione dei tag e degli attributi si fa riferimento al documento che descrive la [notazione SCXML per la rappresentazione di StateCharts usando XML](http://www.w3.org/TR/scxml/)
+
 I tag ammessi sono:
 - scxml
   - datamodel
