@@ -4,8 +4,7 @@ Le classi sono le seguenti
 ***
 ### STATO
 #### attributi
-- id: STRING  
-- iniziale: BOOLEAN ???non serve???  
+- id: STRING   
 - finale: BOOLEAN  
 - transizioni: ARRAY\<TRANSIZIONE\>  
 
