@@ -49,5 +49,5 @@ _inherit_ AZIONE
 - condizioni: HASH_TABLE\<STRING,BOOLEAN\>  
 
 #### routines
-* *chiusura*  
+* *stato_stabile*  
 -- assicura che stato_corrente sia uno stato stabile, eseguendo tutte le transizioni  
