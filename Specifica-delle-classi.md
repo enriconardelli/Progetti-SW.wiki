@@ -39,7 +39,7 @@ _inherit_ AZIONE
 - valore: BOOLEAN
 
 ***
-### FITTIZIA
+### STAMPA
 _inherit_ AZIONE
 #### attributi
 - testo: STRING
