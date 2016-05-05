@@ -29,7 +29,7 @@ Le classi sono le seguenti
 ***
 ### deferred AZIONE
 #### attributi
-- id: STRING
+-- al momento non ci sono attributi
 
 ***
 ### ASSEGNAZIONE
@@ -41,6 +41,8 @@ _inherit_ AZIONE
 ***
 ### FITTIZIA
 _inherit_ AZIONE
+#### attributi
+- testo: STRING
 
 ***
 ### CONFIGURAZIONE
