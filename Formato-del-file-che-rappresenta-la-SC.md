@@ -12,7 +12,7 @@ I tag ammessi sono:
 
 In datamodel si rappresentano le condizioni (che sono booleane nella versione 0) ed i loro valori iniziali. 
 
-Il tag 'assign' individua un'azione che assegna il valore di 'expr' alla condizione 'location'.
+Il tag 'assign' individua un'azione che assegna il valore di 'expr' alla condizione 'location'.  
 Il tag 'log' individua un'azione che stampa sullo schermo il valore di 'expr'.
  
 Gli attributi ammessi sono (+ obbligatorio):
