@@ -2,7 +2,7 @@
 La classe radice (ESECUTORE) dell'applicazione ha la struttura descritta nel seguito.
 
 #### attributi
-conf: CONFIGURAZIONE
+state_chart: CONFIGURAZIONE
 
 stati: HASH_TABLE\<STRING,STATO\>  
 -- serve durante l'istanziazione iniziale di stati, transizione e configurazione  
