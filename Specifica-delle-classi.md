@@ -51,7 +51,7 @@ Le classi sono le seguenti
 - condizioni: HASH_TABLE\<BOOLEAN, STRING\>  
 - stato_iniziale: STATO
 - eventi: ARRAY [STRING]
-- stati: HASH_TABLE [STATO, STRING]
+- stati: HASH_TABLE \<STATO, STRING\>
 
 #### feature
 * La feature _evolvi_SC_ serve per far percorrere alla SC la sequenza di stati determinata dagli eventi nel file _eventi.txt_
