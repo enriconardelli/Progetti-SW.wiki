@@ -105,8 +105,11 @@ richiama la feature
 
 * *has_transition* (evento_corrente: STRING): BOOLEAN
 ***
+
 ### TRANSIZIONE
+
 #### Attributi
+
 	evento: detachable STRING
 
 	condizione: detachable STRING
@@ -116,6 +119,7 @@ richiama la feature
 	assegnazione: detachable ASSEGNAZIONE
 
 	target: STATO
+
 ***
 
 ### deferred AZIONE
