@@ -2,14 +2,11 @@
 La classe radice (ESECUTORE) dell'applicazione ha la struttura descritta nel seguito.
 
 #### attributi
-state_chart: CONFIGURAZIONE
+	state_chart: CONFIGURAZIONE
 
-stati: HASH_TABLE\<STRING,STATO\>  
--- serve durante l'istanziazione iniziale di stati, transizione e configurazione  
--- una volta che è terminata non serve più  
+	eventi: ARRAY [STRING]
 
-eventi: HASH_TABLE\<STRING,EVENTO\>  
--- serve durante la lettura degli eventi dal file  
+	albero: XML_CALLBACKS_NULL_FILTER_DOCUMENT
 
 #### routines
 La feature di creazione (_start_) di ESECUTORE
