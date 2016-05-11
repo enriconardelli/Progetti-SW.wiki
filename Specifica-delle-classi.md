@@ -53,17 +53,29 @@ Le classi sono le seguenti
 
 #### Attributi
 
-  testo: STRING
+
+	testo: STRING
 
 
 ***
 ### CONFIGURAZIONE
 #### Attributi
-- stato_corrente: STATO
-- condizioni: HASH_TABLE\<BOOLEAN, STRING\>  
-- stato_iniziale: STATO
-- eventi: ARRAY [STRING]
-- stati: HASH_TABLE \<STATO, STRING\>
+
+	stato_corrente: STATO
+
+	stato_iniziale: STATO
+
+	eventi: ARRAY [STRING]
+			-- serve durante la lettura degli eventi dal file
+
+	stati: HASH_TABLE [STATO, STRING]
+			-- serve durante l'istanziazione iniziale di stati, transizione e configurazione
+			-- una volta che è terminata non serve più
+
+	condizioni: HASH_TABLE [BOOLEAN, STRING]
+			-- serve durante l'istanziazione iniziale di stati, transizione e configurazione
+			-- una volta che è terminata non serve più
+
 
 #### feature
 * La feature _evolvi_SC_ serve per far percorrere alla SC la sequenza di stati determinata dagli eventi nel file _eventi.txt_
