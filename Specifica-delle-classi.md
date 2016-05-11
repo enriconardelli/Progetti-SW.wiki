@@ -3,10 +3,12 @@ Le classi sono le seguenti
 
 ***
 ### STATO
-#### attributi
-- id: STRING   
-- finale: BOOLEAN  
-- transizioni: ARRAY\<TRANSIZIONE\>  
+#### Attributi
+	transizioni: ARRAY [TRANSIZIONE]
+
+	finale: BOOLEAN
+
+	id: STRING
 
 #### routines
 * *determinismo* (evento_corrente: STRING): BOOLEAN  
@@ -20,33 +22,43 @@ Le classi sono le seguenti
 
 ***
 ### TRANSIZIONE
-#### attributi
-- evento: STRING
-- condizione: STRING
-- assegnazione: ASSEGNAZIONE
-- target: STATO
+#### Attributi
+	evento: detachable STRING
 
+	condizione: detachable STRING
+
+	stampa_log: STAMPA
+
+	assegnazione: detachable ASSEGNAZIONE
+
+	target: STATO
 ***
+
 ### deferred AZIONE
-#### attributi
+#### Attributi
 -- al momento non ci sono attributi
 
 ***
+
 ### ASSEGNAZIONE
 
-#### attributi
-- condizione: STRING
-- valore: BOOLEAN
+#### Attributi
+
+	condizione: STRING
+
+	valore: BOOLEAN
 
 ***
 ### STAMPA
 
-#### attributi
-- testo: STRING
+#### Attributi
+
+  testo: STRING
+
 
 ***
 ### CONFIGURAZIONE
-#### attributi
+#### Attributi
 - stato_corrente: STATO
 - condizioni: HASH_TABLE\<BOOLEAN, STRING\>  
 - stato_iniziale: STATO
