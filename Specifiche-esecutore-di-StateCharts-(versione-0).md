@@ -3,9 +3,9 @@ Nella versione 0 di tale applicazione modelliamo StateCharts che sono sempliceme
 Non rappresentiamo né la storia, né i connettori.  
 
 La SC viene rappresentata da un file XML (_model.xml_) scritto secondo il formato di SCXML.  
-Eventi, condizioni e azioni sono semplici stringhe alfanumeriche, senza alcun operatore logico di combinazione o modifica.  
+Eventi e condizioni sono semplici stringhe alfanumeriche, senza alcun operatore logico di combinazione o modifica.  
 Le condizioni rappresentano valori booleani.  
-Le azioni sono atomiche (si stampa la stringa) oppure assegnazione a condizioni di vero/falso. 
+Le azioni sono atomiche (si stampa la stringa) oppure assegnazione a condizioni di vero/falso. Possono essere presenti più azioni.
 Non consideriamo alcun evento, condizione, azione, né predefiniti né derivati.
 [Un esempio completo di file SCXML](Un-esempio-completo-di-file-SCXML)
 
