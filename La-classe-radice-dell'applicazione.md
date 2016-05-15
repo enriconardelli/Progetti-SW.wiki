@@ -12,7 +12,7 @@ La classe radice (ESECUTORE) dell'applicazione ha la struttura descritta nel seg
 La feature di creazione (_start_) di ESECUTORE
 - legge file SCXML facendone il parsing e creando l'albero che rappresenta la struttura XML
 - legge gli eventi nel file eventi.txt
-- crea la state chart passando l'albero e gli eventi 
+- crea la state chart passando l'albero
 - esegue l'evoluzione della SC richiamando la feature evolvi_SC di configuratore (state chart)
 
 
