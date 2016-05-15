@@ -8,9 +8,6 @@ Questa classe è il cuore del progetto e rappresenta la state chart
 
 	stato_iniziale: STATO
 
-	eventi: ARRAY [STRING]
-			-- serve durante la lettura degli eventi dal file
-
 	stati: HASH_TABLE [STATO, STRING]
 			-- serve durante l'istanziazione iniziale di stati, transizione e configurazione
 			-- una volta che è terminata non serve più
@@ -20,7 +17,7 @@ Questa classe è il cuore del progetto e rappresenta la state chart
 			-- una volta che è terminata non serve più
 #### Feature di creazione
 
-	make_with_condition (gli_eventi: ARRAY [STRING]; albero: XML_CALLBACKS_NULL_FILTER_DOCUMENT)
+	make (albero: XML_CALLBACKS_NULL_FILTER_DOCUMENT)
 		do
 			create stato_iniziale.make_empty
 			stato_iniziale.set_final
@@ -28,7 +25,6 @@ Questa classe è il cuore del progetto e rappresenta la state chart
 			create condizioni.make (1)
 			crea_stati_e_condizioni (albero)
 			stato_corrente := stato_iniziale
-			eventi := gli_eventi
 		end
 
 #### Feature di evoluzione
@@ -36,7 +32,7 @@ Questa classe è il cuore del progetto e rappresenta la state chart
 
 richiama la feature
 
-               *esegui_azioni (evento_corrente: STRING)
+               * esegui_azioni (evento_corrente: STRING)
 
 #### Features di istanziazione  e inizializzazione
 
@@ -71,7 +67,7 @@ richiama la feature
        che a sua volta invoca:
 
                  * assegnazione_azioni (assign_list: LIST [XML_ELEMENT]; transizione: TRANSIZIONE)
-                 * assegnazione_eventi (transition_list: LIST [XML_ELEMENT]; transizione: TRANSIZIONE)
+                 * assegnazione_evento (transition_list: LIST [XML_ELEMENT]; transizione: TRANSIZIONE)
                  * assegnazione_condizione (transition_list: LIST [XML_ELEMENT]; transizione: TRANSIZIONE)
 
 
@@ -92,18 +88,16 @@ richiama la feature
 	id: STRING
 
 #### routines
-* *determinismo* (evento_corrente: STRING): BOOLEAN  
--- ritorna vero se con evento_corrente è attivabile nella configurazione corrente al più 1 transizione  
--- ritorna falso se con evento_corrente sono attivabili nella configurazione corrente almeno 2 transizioni  
+*  *numero_transizioni_abilitate* (evento_corrente: STRING; hash_delle_condizioni: HASH_TABLE [BOOLEAN, STRING]): INTEGER
+-- ritorna il numero di transizioni attivabili con evento_corrente nella configurazione corrente
 
 * *target* (evento_corrente: STRING): STATO  
-**require** *determinismo* (evento_corrente)  
 -- ritorna Void se con evento_corrente nella configurazione corrente non è attivabile alcuna transizione  
 -- ritorna lo stato a cui porta l'unica transizione attivabile nella configurazione corrente con evento_corrente
 
 * *get_transition* (evento_corrente: STRING): TRANSIZIONE
 
-* *has_transition* (evento_corrente: STRING): BOOLEAN
+
 ***
 
 ### TRANSIZIONE
@@ -114,17 +108,16 @@ richiama la feature
 
 	condizione: detachable STRING
 
-	stampa_log: STAMPA
-
-	assegnazione: detachable ASSEGNAZIONE
+	azioni: ARRAY [AZIONE]
 
 	target: STATO
 
 ***
 
 ### deferred AZIONE
-#### Attributi
--- al momento non ci sono attributi
+#### Feature 
+
+    action(condizioni:  HASH_TABLE [BOOLEAN, STRING])
 
 ***
 
