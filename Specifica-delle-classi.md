@@ -6,8 +6,11 @@ Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW
 ***
 ### [STATO](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/stato.e)
 
+Un'istanza di questa classe rappresenta completamente uno stato della SC. In particolare rappresenta tutte le sue transizioni uscenti (come definite nella SC letta).
+
+
 #### routines
-*  *numero_transizioni_abilitate* (evento_corrente: STRING; hash_delle_condizioni: HASH_TABLE [BOOLEAN, STRING]): INTEGER
+*  *numero_transizioni_abilitate* (evento_corrente: STRING; hash_delle_condizioni: HASH_TABLE [BOOLEAN, STRING]): INTEGER  
 -- ritorna il numero di transizioni attivabili con evento_corrente nella configurazione corrente
 
 * *target* (evento_corrente: STRING): STATO  
@@ -33,10 +36,9 @@ Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW
 
 ***
 
-### deferred AZIONE
-#### Feature 
+### deferred [AZIONE](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/azione.e)
 
-    action(condizioni:  HASH_TABLE [BOOLEAN, STRING])
+La classe astratta le cui sottoclassi implementano le azioni possibili per le SC modellate
 
 ***
 
@@ -49,12 +51,9 @@ Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW
 	valore: BOOLEAN
 
 ***
-### STAMPA
+### [STAMPA](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/stampa.e)
 
-#### Attributi
-
-
-	testo: STRING
+La sottoclasse che implementa l'azione di stampa per una stringa passata come argomento
 
 
 ***
