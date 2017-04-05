@@ -4,7 +4,7 @@ Le classi sono le seguenti:
 Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-Configurazione)
 
 ***
-### STATO
+### [STATO](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/stato.e)
 
 #### Attributi
 	transizioni: ARRAY [TRANSIZIONE]
