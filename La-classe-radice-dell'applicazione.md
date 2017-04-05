@@ -20,7 +20,6 @@ La feature di creazione (_start_) di ESECUTORE
 - acquisisci eventi
 - verifica eventi
 - crea albero
- 
 
 
 
