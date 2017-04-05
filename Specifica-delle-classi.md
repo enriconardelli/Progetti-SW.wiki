@@ -1,17 +1,10 @@
 Le classi sono le seguenti:
 ***
-### CONFIGURAZIONE
+### [CONFIGURAZIONE](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/configurazione.e)
 Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-Configurazione)
 
 ***
 ### [STATO](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/stato.e)
-
-#### Attributi
-	transizioni: ARRAY [TRANSIZIONE]
-
-	finale: BOOLEAN
-
-	id: STRING
 
 #### routines
 *  *numero_transizioni_abilitate* (evento_corrente: STRING; hash_delle_condizioni: HASH_TABLE [BOOLEAN, STRING]): INTEGER
