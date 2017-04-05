@@ -1,7 +1,7 @@
 Le classi sono le seguenti:
 ***
 ### CONFIGURAZIONE
-Viene descritta nella sua pagina
+Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-Configurazione)
 
 ***
 ### STATO
