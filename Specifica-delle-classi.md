@@ -22,7 +22,7 @@ Un'istanza di questa classe rappresenta completamente uno stato della SC. In par
 
 ***
 
-### TRANSIZIONE
+### [TRANSIZIONE](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/transizione.e)
 
 #### Attributi
 
@@ -42,7 +42,7 @@ La classe astratta le cui sottoclassi implementano le azioni possibili per le SC
 
 ***
 
-### ASSEGNAZIONE
+### [ASSEGNAZIONE](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/assegnazione.e)
 
 #### Attributi
 
