@@ -41,7 +41,7 @@ richiama la feature
  richiama:
 
   1) istanzia_stati_e_condizioni (lis_el: LIST [XML_ELEMENT])
-   -- istanzia nella SC gli stati presenti in <state> e le condizioni presenti in  \<datamodel>
+  -- istanzia nella SC gli stati presenti in \<state> e le condizioni presenti in  \<datamodel>
                  
   che a sua volta richiama:   
  
