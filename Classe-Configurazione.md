@@ -1,4 +1,4 @@
-### CONFIGURAZIONE
+### [CONFIGURAZIONE](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/configurazione.e)
 Questa classe è il cuore del progetto e rappresenta la state chart 
 #### Attributi
 
