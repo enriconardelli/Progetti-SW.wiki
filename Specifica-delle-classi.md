@@ -57,6 +57,6 @@ La sottoclasse che implementa l'azione di stampa per una stringa passata come ar
 
 #### Attributi
 
-         testo: STRING
+        testo: STRING
 
 ***
