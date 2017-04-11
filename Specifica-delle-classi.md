@@ -55,5 +55,11 @@ La classe astratta le cui sottoclassi implementano le azioni possibili per le SC
 
 La sottoclasse che implementa l'azione di stampa per una stringa passata come argomento
 
+#### Attributi
+
+         testo: STRING
+
+***
+
 
 ***
