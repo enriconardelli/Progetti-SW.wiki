@@ -1,7 +1,7 @@
 Le classi sono le seguenti:
 ***
 ### [CONFIGURAZIONE](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/configurazione.e)
-Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-Configurazione)
+Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-CONFIGURAZIONE)
 
 ***
 ### [STATO](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/stato.e)
