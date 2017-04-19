@@ -5,7 +5,7 @@ La classe radice (ESECUTORE) dell'applicazione ha gli attributi per rappresentar
 La feature di creazione di ESECUTORE
 - legge file SCXML facendone il parsing e creando l'albero che rappresenta la struttura XML
 - legge gli eventi dal file con cui si forniscono gli eventi all'esecutore
-- crea la SC sulla base dell'albero creato
+- crea la SC come istanza di [CONFIGURAZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-CONFIGURAZIONE) sulla base dell'albero creato
 - avvia l'evoluzione della SC
 
 #### Altre features
