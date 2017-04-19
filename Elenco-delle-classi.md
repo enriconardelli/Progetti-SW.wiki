@@ -12,15 +12,7 @@ Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW
 
 ### [TRANSIZIONE](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/transizione.e)
 
-#### Attributi
-
-	evento: detachable STRING
-
-	condizione: detachable STRING
-
-	azioni: ARRAY [AZIONE]
-
-	target: STATO
+Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-TRANSIZIONE)
 
 ***
 
