@@ -1,4 +1,4 @@
-* [Esecuzione di StateCharts](https://github.com/enriconardelli/Progetti-SW/wiki/Home)
+* [HOME](https://github.com/enriconardelli/Progetti-SW/wiki/Home)
 * [Specifica delle classi](https://github.com/enriconardelli/Progetti-SW/wiki/Specifica-delle-classi)
   * [Classe ESECUTORE (radice)](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-ESECUTORE-(radice))
   * [Classe CONFIGURAZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-CONFIGURAZIONE)
