@@ -4,19 +4,19 @@ Le classi sono le seguenti:
 Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-CONFIGURAZIONE) e questo è il [suo codice](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/configurazione.e).
 
 ***
-### [STATO](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/stato.e)
+### STATO
 
 Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-STATO) e questo è il [suo codice](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/stato.e).
 
 ***
 
-### [TRANSIZIONE](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/transizione.e)
+### TRANSIZIONE
 
 Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-TRANSIZIONE) e questo è il [suo codice](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/transizione.e).
 
 ***
 
-### deferred [AZIONE](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/azione.e)
+### deferred AZIONE
 
 Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-AZIONE) e questo è il [suo codice](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/azione.e).
 
