@@ -4,7 +4,7 @@
   * [Classe CONFIGURAZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-CONFIGURAZIONE)
   * [Classe STATO](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-STATO)
   * [Classe TRANSIZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-TRANSIZIONE)
-  * [Classe deferredAZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-AZIONE)
+  * [Classe deferred AZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-AZIONE)
 * [Formato del file che rappresenta la SC](https://github.com/enriconardelli/Progetti-SW/wiki/Formato-del-file-che-rappresenta-la-SC)
   * [Un esempio completo di file con SC](https://github.com/enriconardelli/Progetti-SW/wiki/Un-esempio-completo-di-file-con-SC)
 * [Specifiche (versione 0) esecutore di StateCharts](https://github.com/enriconardelli/Progetti-SW/wiki/Specifiche-(versione-0)-esecutore-di-StateCharts)
