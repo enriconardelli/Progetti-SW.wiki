@@ -1,4 +1,5 @@
 La classe astratta le cui sottoclassi implementano le azioni possibili per le SC modellate.
+
 Ha come sottoclassi:
 
   * ASSEGNAZIONE
