@@ -1,9 +1,14 @@
-La classe astratta le cui sottoclassi, descritte nelle loro pagine, implementano le azioni possibili per le SC modellate.
+La classe astratta le cui sottoclassi implementano le azioni possibili per le SC modellate.
+Ha come sottoclassi:
+
   * ASSEGNAZIONE
-    Descritta nella sua pagina
+
+    Viene descritta nella sua pagina e questo è il [suo codice](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/assegnazione.e)
+
   * STAMPA
 
-### [ASSEGNAZIONE](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/assegnazione.e)
+    Viene descritta nella sua pagina e questo è il [suo codice](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/stampa.e)
+
 
 La sottoclasse che rappresenta l'azione di assegnazione
 
