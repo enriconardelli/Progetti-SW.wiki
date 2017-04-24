@@ -1,4 +1,6 @@
+La classe astratta le cui sottoclassi implementano le azioni possibili per le SC modellate.
 
+Le sue sottoclassi sono:
 
 ### [ASSEGNAZIONE](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/assegnazione.e)
 
