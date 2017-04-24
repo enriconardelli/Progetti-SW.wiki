@@ -18,7 +18,7 @@ Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW
 
 ### deferred [AZIONE](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/azione.e)
 
-Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-deferred AZIONE) e questo è il [suo codice](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/azione.e).
+Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-deferredAZIONE) e questo è il [suo codice](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/azione.e).
 
 La classe astratta le cui sottoclassi implementano le azioni possibili per le SC modellate
 
