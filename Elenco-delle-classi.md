@@ -18,27 +18,7 @@ Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW
 
 ### deferred [AZIONE](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/azione.e)
 
-Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-deferredAZIONE) e questo è il [suo codice](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/azione.e).
-
-La classe astratta le cui sottoclassi implementano le azioni possibili per le SC modellate
+Viene descritta nella [sua pagina](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-AZIONE) e questo è il [suo codice](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/azione.e).
 
 ***
 
-### [ASSEGNAZIONE](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/assegnazione.e)
-
-#### Attributi
-
-	condizione: STRING
-
-	valore: BOOLEAN
-
-***
-### [STAMPA](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/stampa.e)
-
-La sottoclasse che implementa l'azione di stampa per una stringa passata come argomento
-
-#### Attributi
-
-	testo: STRING
-
-***
