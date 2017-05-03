@@ -12,7 +12,3 @@ Non consideriamo alcun evento, condizione, azione, né predefiniti né derivati.
 Gli eventi che vengono letti dalla SC per determinare la sua evoluzione sono rappresentati in un file testuale _eventi.txt_, uno per riga.
 
 [Formato del file che rappresenta la SC](Formato-del-file-che-rappresenta-la-SC)
-
-[Specifica delle classi](Specifica-delle-classi)
-
-[Descrizione della classe radice dell'applicazione](La-classe-radice-dell%27applicazione)
