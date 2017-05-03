@@ -1,6 +1,6 @@
 Un'istanza di questa classe rappresenta completamente uno stato della SC. Questo è [il suo codice](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/stato.e).
 
-Uno stato rappresenta tutte le sue transizioni uscenti mediante un array di istanze di [TRANSIZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-TRANSIZIONE).
+Uno stato rappresenta tutte le sue transizioni uscenti mediante un array di istanze di [TRANSIZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/TRANSIZIONE).
 
 #### comandi
 * creazione
