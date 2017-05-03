@@ -1,5 +1,4 @@
-### [ESECUTORE](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/esecutore.e)
-La classe radice (ESECUTORE) dell'applicazione ha gli attributi per rappresentare la SC letta e la SC in esecuzione.
+La classe radice (ESECUTORE) dell'applicazione ha gli attributi per rappresentare la SC letta e la SC in esecuzione. Questo è [il suo codice](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/esecutore.e).
 
 #### Feature radice 
 La feature di creazione di ESECUTORE
