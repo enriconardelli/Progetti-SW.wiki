@@ -1,38 +1,16 @@
 Questa classe è il cuore del progetto e rappresenta la state chart.
 Questo è [il suo codice](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/configurazione.e).
-#### Attributi
 
-	stato_corrente: STATO
-
-	stato_iniziale: STATO
-
-	stati: HASH_TABLE [STATO, STRING]
-			-- serve durante l'istanziazione iniziale di stati, transizione e configurazione
-			-- una volta che è terminata non serve più
-
-	condizioni: HASH_TABLE [BOOLEAN, STRING]
-			-- serve durante l'istanziazione iniziale di stati, transizione e configurazione
-			-- una volta che è terminata non serve più
 #### Feature di creazione
 
-	make (albero: XML_CALLBACKS_NULL_FILTER_DOCUMENT)
-		do
-			create stato_iniziale.make_empty
-			stato_iniziale.set_final
-			create stati.make (1)
-			create condizioni.make (1)
-			crea_stati_e_condizioni (albero)
-			stato_corrente := stato_iniziale
-		end
+* La feature di creazione _make_ dopo aver creato lo stato iniziale, crea gli attributi per rappresentare gli stati e le condizioni e poi li istanzia mediante _crea_stati_e_condizioni_ leggendo la SC dal file in ingresso.
 
 #### Feature di evoluzione
-* La feature _evolvi_SC_ serve per far percorrere alla SC la sequenza di stati determinata dagli eventi nel file _eventi.txt_
-
-richiama la feature
-
-               * esegui_azioni (evento_corrente: STRING)
+* La feature _evolvi_SC_ serve per far percorrere alla SC la sequenza di stati determinata dagli eventi nel file di ingresso, richiamando la feature _esegui_azioni_
 
 #### Features di istanziazione  e inizializzazione
+
+* _set_stato_corrente_
 
 * crea_stati_e_condizioni (albero: XML_CALLBACKS_NULL_FILTER_DOCUMENT)
 -- riempie le hashtable degli stati e delle condizioni
