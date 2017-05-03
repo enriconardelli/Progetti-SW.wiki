@@ -1,6 +1,6 @@
 Le classi sono le seguenti:
 
-### [ESECUTORE](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-ESECUTORE)
+### [ESECUTORE](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-ESECUTORE) (radice) 
 
 ### [CONFIGURAZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-CONFIGURAZIONE)
 
