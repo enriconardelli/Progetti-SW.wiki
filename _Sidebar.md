@@ -4,7 +4,7 @@
   * [CONFIGURAZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/CONFIGURAZIONE)
   * [STATO](https://github.com/enriconardelli/Progetti-SW/wiki/STATO)
   * [TRANSIZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/TRANSIZIONE)
-  * [deferred AZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/AZIONE)
+  * [deferred AZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/deferred-AZIONE)
     * [ASSEGNAZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/ASSEGNAZIONE)    
     * [STAMPA](https://github.com/enriconardelli/Progetti-SW/wiki/STAMPA)
 * [Formato del file che rappresenta la SC](https://github.com/enriconardelli/Progetti-SW/wiki/Formato-del-file-che-rappresenta-la-SC)
