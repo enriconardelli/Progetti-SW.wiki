@@ -6,7 +6,7 @@ La SC viene rappresentata da un file XML (_model.xml_) scritto secondo il format
 Eventi e condizioni sono semplici stringhe alfanumeriche, senza alcun operatore logico di combinazione o modifica.  
 Le condizioni rappresentano valori booleani.  
 Le azioni sono atomiche (si stampa la stringa) oppure assegnazione a condizioni di vero/falso. Possono essere presenti più azioni.
-Non consideriamo alcun evento, condizione, azione, né predefiniti né derivati.
+Non consideriamo né gestiamo alcun evento predefinito o derivato. Lo stesso per condizioni e azioni.
 [Un esempio completo di file SCXML](Un-esempio-completo-di-file-SCXML)
 
 Gli eventi che vengono letti dalla SC per determinare la sua evoluzione sono rappresentati in un file testuale _eventi.txt_, uno per riga.
