@@ -1,5 +1,5 @@
 * [HOME](https://github.com/enriconardelli/Progetti-SW/wiki/Home)
-* [Elenco delle classi](https://github.com/enriconardelli/Progetti-SW/wiki/Elenco-delle-classi)
+* Elenco delle classi:
   * [ESECUTORE (radice)](https://github.com/enriconardelli/Progetti-SW/wiki/ESECUTORE-(radice))
   * [CONFIGURAZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/CONFIGURAZIONE)
   * [STATO](https://github.com/enriconardelli/Progetti-SW/wiki/STATO)
