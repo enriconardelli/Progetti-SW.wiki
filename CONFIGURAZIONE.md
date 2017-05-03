@@ -1,6 +1,8 @@
 Questa classe è il cuore del progetto e rappresenta la state chart.
 Questo è [il suo codice](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/configurazione.e).
 
+La SC viene rappresentata mediante una serie di istanze di [STATO](https://github.com/enriconardelli/Progetti-SW/wiki/STATO) che sono connesse attraverso le varie istanze di [TRANSIZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/TRANSIZIONE) ognuna delle quali rappresenta una transizione uscente dallo stato.
+
 #### Feature di creazione
 
 * La feature di creazione _make_ dopo aver creato lo stato iniziale, crea gli attributi per rappresentare gli stati e le condizioni e poi li istanzia mediante _crea_stati_e_condizioni_ leggendo la SC dal file in ingresso.
@@ -12,45 +14,15 @@ Questo è [il suo codice](https://github.com/enriconardelli/Progetti-SW/blob/mas
 
 * _set_stato_corrente_
 
-* crea_stati_e_condizioni (albero: XML_CALLBACKS_NULL_FILTER_DOCUMENT)
--- riempie le hashtable degli stati e delle condizioni
--- inizializza ogni stato con le sue transizioni con eventi ed azioni 
-    
- richiama:
-
-  1) istanzia_stati_e_condizioni (lis_el: LIST [XML_ELEMENT])
-  -- istanzia nella SC gli stati presenti in \<state> e le condizioni presenti in  \<datamodel>
-                 
-  che a sua volta richiama:   
- 
-        * istanzia_condizioni (lis_data: LIST [XML_ELEMENT])
-        -- istanzia nella SC le condizioni presenti in \<datamodel\>.
- 
-
+* _crea_stati_e_condizioni_ (prima riempie le hashtable degli stati e delle condizioni e poi inizializza ogni stato con le sue transizioni con eventi ed azioni). Richiama:  
+  1. _istanzia_stati_e_condizioni_ (istanzia nella SC gli stati presenti in \<state> e le condizioni presenti in  \<datamodel>)  
+  che a sua volta richiama _istanzia_condizioni_ (istanzia nella SC le condizioni presenti in \<datamodel\>)  
         
- 2) imposta_stato_iniziale (radice: XML_ELEMENT)
-       
+  2. _imposta_stato_iniziale_
 
+  3. _inizializza_stati_ (assegna agli stati presenti nella SC le transizioni con eventi e azioni) che richiama _riempi_stato_ che a sua volta invoca:  
+    ° _assegnazione_azioni_  
+    ° _assegnazione_evento_  
+    ° _assegnazione_condizione_  
 
-
- 3) inizializza_stati (lis_el: LIST [XML_ELEMENT])
--- assegna agli stati presenti nella SC le transizioni con eventi e azioni
-
-      che richiama:
-               
-      * riempi_stato (id_stato: STRING; element: XML_ELEMENT)
-
-       che a sua volta invoca:
-
-                 * assegnazione_azioni (assign_list: LIST [XML_ELEMENT]; transizione: TRANSIZIONE)
-                 * assegnazione_evento (transition_list: LIST [XML_ELEMENT]; transizione: TRANSIZIONE)
-                 * assegnazione_condizione (transition_list: LIST [XML_ELEMENT]; transizione: TRANSIZIONE)
-
-
-
-
-
-* stato_stabile  
--- assicura che stato_corrente sia uno stato stabile, eseguendo tutte le transizioni  
-
-***
+* _stato_stabile_  (assicura che stato_corrente sia uno stato stabile, eseguendo tutte le transizioni)
