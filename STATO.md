@@ -7,13 +7,10 @@ Uno stato rappresenta tutte le sue transizioni uscenti mediante un array di ista
 * modifica attributi
 
 #### query
-(fanno tutte riferimento all'evento_corrente nella configurazione corrente)
-*  numero di transizioni attivabili
-*  numero di transizioni attivabili nel caso in cui non ci sia un evento_corrente
-*  se la transizione corrente è attivabile
-*  stato a cui porta l'unica transizione attivabile
-*  stato a cui porta l'unica transizione attivabile nel caso in cui non ci sia un evento_corrente
+(fanno tutte riferimento all'evento_corrente nella configurazione corrente, ma valgono anche nel caso in cui ci sia una transizione senza evento)
+*  _numero_transizioni_abilitate_ ritorna il numero di transizioni attivabili 
+*  _attivabile_  verifica che la transizione sia attivabile
+*  _target_ rappresenta lo stato a cui porta l'unica transizione attivabile
 
 NB query di cui non è chiaro l'utilizzo
-* restituisce la transizione di indice più alto che ha come evento l'argomento (perché solo quella di indice più alto??)
-* restituisce un array di stringhe che sono gli eventi delle transizioni di indice corrispondente (se però le ultime transizioni sono senza evento l'array è più corto??)
+* _get_transition_ restituisce la transizione di indice più alto che ha come evento l'argomento (perché solo quella di indice più alto??)
