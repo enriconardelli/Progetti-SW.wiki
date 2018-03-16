@@ -9,8 +9,8 @@ La feature di creazione di ESECUTORE
 
 #### Altre features
 - acquisisci eventi
-- verifica eventi
-- crea albero
+- verifica eventi esterni
+
 
 
 
