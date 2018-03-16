@@ -8,7 +8,7 @@ La SC viene rappresentata mediante una serie di istanze di [STATO](https://githu
 * La feature di creazione _make_ dopo aver creato lo stato iniziale e l'albero che rappresenta la SC letta da file, crea gli attributi per rappresentare gli stati e le condizioni e poi li istanzia mediante _crea_stati_e_condizioni_ a partire dall'albero che rappresenta la SC.
 
 #### Feature di evoluzione
-* La feature _crea_albero_ 
+* La feature _crea_albero_ legge file SCXML facendone il parsing e creando l'albero che rappresenta la struttura XML 
 
 * La feature _evolvi_SC_ serve per far percorrere alla SC la sequenza di stati determinata dagli eventi nel file di ingresso, richiamando la feature _esegui_azioni_
 
