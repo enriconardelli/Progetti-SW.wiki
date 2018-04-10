@@ -1,6 +1,6 @@
 * [HOME](https://github.com/enriconardelli/Progetti-SW/wiki/Home)
 * [Specifiche (versione 0) esecutore di StateCharts](https://github.com/enriconardelli/Progetti-SW/wiki/Specifiche-(versione-0)-esecutore-di-StateCharts)
-* [Formato del file che rappresenta la SC](https://github.com/enriconardelli/Progetti-SW/wiki/Formato-del-file-che-rappresenta-la-SC)
+  * [Formato del file che rappresenta la SC](https://github.com/enriconardelli/Progetti-SW/wiki/Formato-del-file-che-rappresenta-la-SC)
   * [Un esempio completo di file con SC](https://github.com/enriconardelli/Progetti-SW/wiki/Un-esempio-completo-di-file-con-SC)
 * Elenco delle classi:
   * [ESECUTORE (radice)](https://github.com/enriconardelli/Progetti-SW/wiki/ESECUTORE-(radice))
