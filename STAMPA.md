@@ -6,4 +6,4 @@ La sottoclasse che implementa l'azione di stampa per una stringa passata come ar
 
 #### Feature
 
-* _action_
+* _action_ stampa il contenuto di _testo_
