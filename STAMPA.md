@@ -2,8 +2,8 @@ La sottoclasse che implementa l'azione di stampa per una stringa passata come ar
 
 #### Feature di creazione
 
-* make_with_text
+* _make_with_text_
 
 #### Feature
 
-* action
+* _action_
