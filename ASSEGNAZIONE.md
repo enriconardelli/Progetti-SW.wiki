@@ -8,4 +8,4 @@ La sottoclasse che rappresenta l'azione di assegnazione. Questo è [il suo codic
 
 * _modifica_condizioni_
 
-* _action_
+* _action_ stampa _condizione_ e aggiorna _condizioni_
