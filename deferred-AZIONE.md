@@ -2,7 +2,7 @@ La classe astratta le cui sottoclassi implementano le azioni possibili per le SC
 
 #### Feature
 
-* La feature action è deferred.
+* La feature _action_ è deferred.
 
 Ha come sottoclassi:
 
