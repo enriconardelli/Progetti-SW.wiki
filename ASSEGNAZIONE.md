@@ -2,10 +2,10 @@ La sottoclasse che rappresenta l'azione di assegnazione. Questo è [il suo codic
 
 #### Feature di creazione
 
-* make_with_cond_and_value
+* _make_with_cond_and_value
 
 #### Feature
 
-* modifica_condizioni
+* _modifica_condizioni
 
-* action
+* _action
