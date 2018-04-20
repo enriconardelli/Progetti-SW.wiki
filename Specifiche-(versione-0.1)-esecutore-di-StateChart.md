@@ -9,3 +9,5 @@ Le condizioni rappresentano valori booleani.
 Le azioni sono atomiche (si stampa la stringa) oppure assegnazione a condizioni di vero/falso. Possono essere presenti più azioni. Non consideriamo né gestiamo alcun evento predefinito o derivato. Lo stesso per condizioni e azioni. Un esempio completo di file SCXML
 
 L'evoluzione richiesta alla SC è determinata da un file testuale istanti.txt, sul quale ogni riga rappresenta gli eventi che accadono in quell'istante, separati da uno o più spazi.
+
+La precedente [versione 0](https://github.com/enriconardelli/Progetti-SW/wiki/Specifiche-(versione-0)-esecutore-di-StateCharts)
