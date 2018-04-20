@@ -10,3 +10,4 @@
   * [deferred AZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/deferred-AZIONE)
     * [ASSEGNAZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/ASSEGNAZIONE)    
     * [STAMPA](https://github.com/enriconardelli/Progetti-SW/wiki/STAMPA)
+* [Piano di lavoro]()
