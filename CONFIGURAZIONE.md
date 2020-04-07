@@ -1,4 +1,4 @@
-Questa classe è il cuore del progetto e rappresenta la state chart.
+Questa classe è il cuore del progetto: rappresenta la state chart e ne gestisce l'evoluzione.
 Questo è [il suo codice](https://github.com/enriconardelli/Progetti-SW/blob/master/SC_XML_fs_0/configurazione.e).
 
 La SC viene rappresentata mediante una serie di istanze di [STATO](https://github.com/enriconardelli/Progetti-SW/wiki/STATO) che sono connesse attraverso le varie istanze di [TRANSIZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/TRANSIZIONE) ognuna delle quali rappresenta una transizione uscente dallo stato.
