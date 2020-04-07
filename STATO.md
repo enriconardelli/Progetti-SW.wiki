@@ -9,7 +9,7 @@ Uno stato rappresenta tutte le sue transizioni uscenti mediante un array di ista
 #### query
 (fanno tutte riferimento all'evento_corrente nella configurazione corrente, ma valgono anche nel caso in cui ci sia una transizione senza evento)
 *  _numero_transizioni_abilitate_ ritorna il numero di transizioni attivabili 
-*  _attivabile_  verifica che la transizione sia attivabile
+*  _attivabile_  verifica che la transizione di indice passato come argomento sia attivabile
 *  _target_ rappresenta lo stato a cui porta l'unica transizione attivabile
 
 NB query di cui non è chiaro l'utilizzo
