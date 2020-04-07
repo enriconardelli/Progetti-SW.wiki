@@ -3,12 +3,18 @@ Questo è [il suo codice](https://github.com/enriconardelli/Progetti-SW/blob/mas
 
 La SC viene rappresentata mediante una serie di istanze di [STATO](https://github.com/enriconardelli/Progetti-SW/wiki/STATO) che sono connesse attraverso le varie istanze di [TRANSIZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/TRANSIZIONE) ognuna delle quali rappresenta una transizione uscente dallo stato.
 
+#### Attributi
+* La tabella hash che rappresenta gli stati
+* La tabella hash che rappresenta le condizioni
+
 #### Feature di creazione
 
 * La feature di creazione _make_ dopo aver creato lo stato iniziale e l'albero che rappresenta la SC letta da file, crea gli attributi per rappresentare gli stati e le condizioni e poi li istanzia mediante _crea_stati_e_condizioni_ a partire dall'albero che rappresenta la SC.
 
 #### Feature di evoluzione
 * La feature _evolvi_SC_ serve per far percorrere alla SC la sequenza di stati determinata dagli eventi nel file di ingresso, richiamando la feature _esegui_azioni_
+
+* _stabilizza_stato_  (assicura che stato_corrente sia uno stato stabile, eseguendo tutte le transizioni)
 
 #### Features di istanziazione  e inizializzazione
 
@@ -26,5 +32,3 @@ La SC viene rappresentata mediante una serie di istanze di [STATO](https://githu
     ° _assegnazione_azioni_  
     ° _assegnazione_evento_  
     ° _assegnazione_condizione_  
-
-* _stabilizza_stato_  (assicura che stato_corrente sia uno stato stabile, eseguendo tutte le transizioni)
