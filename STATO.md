@@ -12,5 +12,5 @@ Uno stato rappresenta tutte le sue transizioni uscenti mediante un array di ista
 *  _attivabile_  verifica che la transizione di indice passato come argomento sia attivabile
 *  _target_ rappresenta lo stato a cui porta l'unica transizione attivabile
 
-NB query di cui non è chiaro l'utilizzo
-* _get_transition_ restituisce la transizione di indice più alto che ha come evento l'argomento (perché solo quella di indice più alto??)
+NB query probabilmente da eliminare
+* _get_transition_ restituisce la transizione di indice più alto che ha come evento l'argomento passato
