@@ -3,7 +3,7 @@ La classe radice (ESECUTORE) dell'applicazione ha gli attributi per rappresentar
 #### Feature radice 
 La feature di creazione di ESECUTORE
 - legge gli eventi dal file con cui si forniscono gli eventi all'esecutore e li rappresenta in un ARRAY _eventi_
-- crea la SC come istanza di [CONFIGURAZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/Classe-CONFIGURAZIONE) 
+- crea la SC come istanza di [CONFIGURAZIONE](https://github.com/enriconardelli/Progetti-SW/wiki/CONFIGURAZIONE) 
 - avvia l'evoluzione della SC con l'ARRAY _eventi_
 
 #### Altre features
